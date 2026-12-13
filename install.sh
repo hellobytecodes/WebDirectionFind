@@ -9,6 +9,6 @@ apt update -y
 apt upgrade -y
 pkg install dirb -y
 echo ""
-echo "\033[32mInstalling Successful ✓"
+echo $'\033[32mInstalling Successful ✓'
 echo ""
 exit
