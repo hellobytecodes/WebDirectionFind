@@ -27,7 +27,7 @@ chmod +x install.sh
 chmod +x FindDirection.sh
 ```
 ```
-bash FindDirection.sh
+./FindDirection.sh
 ```
 
 Thank you and God By♥️
